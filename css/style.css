@@ -1064,11 +1064,11 @@ main {
   text-align: left !important;
 }
 
-.section--about img {
-  max-width: 190px !important;
-  padding: 7px;
-  border: 1px solid rgba(201, 239, 116, 0.72);
-  background: rgba(255, 255, 255, 0.08);
+.section--about .about__avatar {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  object-fit: contain;
 }
 
 .section--about .lead {
@@ -1449,8 +1449,8 @@ main {
     text-align: left !important;
   }
 
-  .section--about img {
-    max-width: 132px !important;
+  .section--about .about__avatar {
+    width: 180px;
   }
 
   .section--about .lead {
